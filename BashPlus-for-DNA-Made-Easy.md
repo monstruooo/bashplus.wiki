@@ -42,6 +42,18 @@ Next we create two A records, one of them naked. Notice that until _dnsme update
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
 
-Next we are adding a TXT and a CNAME. Notice how you can configure a different TTL than default
+Next we are adding a TXT and a CNAME. 
+Notice again the use of _dnsme updatedb_ to refresh the domain data
+Also, notice how you can configure a different TTL than default 1800
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_TXT_CNAME.jpg)
+
+If you want to create records of other types, consult the [API documentation](http://www.dnsmadeeasy.com/pdf/API-Docv2.pdf)
+
+For example, for an MX record you will need additional mxLevel field
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/record_fields.jpg)
+
+So you will add mxLevel= to the list of arguments of _dnsme mk_
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/mk_MX.jpg)
