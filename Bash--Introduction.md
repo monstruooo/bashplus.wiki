@@ -1,5 +1,3 @@
-### **Bash+ Introduction**
-
 Bash+ is a set of functions written in Linux shell itself that integrates  APIs of various providers into the command line of the shell. You can also say that bash+ is a method to command-line the API. 
 
 The goal of bash+ is to provide system admins/devops with an easy way to script operations vs different providers. Ideally, even a person with the most basic command of the Linux shell should be able to script operations.
