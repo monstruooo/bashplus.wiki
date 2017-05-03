@@ -63,7 +63,7 @@ So you will add mxLevel= to the list of arguments of _dnsme mk_
 ### **Updating records**
 
 You update records the same way you create them with the exception of naked records. 
-For normal records just run _dnsme mk_ again with parameters you need
+For normal records just run _dnsme mk_ again with new values
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/update_record.jpg)
 
