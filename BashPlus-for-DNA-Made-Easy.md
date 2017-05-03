@@ -10,5 +10,7 @@ Contrary to the common misconception, integrating APIs into the Linux shell is v
 
 ### **Getting started**
 
+You start by sourcing bash+ functions
+
 ![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/src_func.jpg)
 
