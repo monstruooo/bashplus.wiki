@@ -58,7 +58,17 @@ So you will add mxLevel= to the list of arguments of _dnsme mk_
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_MX.jpg)
 
-##
+***
 
 ### **Updating records**
 
+You update records the same way you create them with the exception of naked records. 
+For normal records just run _dnsme mk_ again with parameters you need
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/update_record.jpg)
+
+For naked records, you need to specify their id to identify them
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/update_naked.jpg) 
+
+You can add id when working with any existing record, not only naked. This may even make the command run a bit faster
