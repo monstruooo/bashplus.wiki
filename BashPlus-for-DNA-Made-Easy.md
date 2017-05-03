@@ -10,7 +10,6 @@ Contrary to the common misconception, integrating APIs into the Linux shell is v
 
 ***
 
-### **Contents**
 ### 1. Getting started
 ### 2. Listing/Creating records
 
