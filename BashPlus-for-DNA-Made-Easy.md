@@ -57,3 +57,8 @@ For example, for an MX record you will need additional mxLevel field
 So you will add mxLevel= to the list of arguments of _dnsme mk_
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_MX.jpg)
+
+##
+
+### **Updating records**
+
