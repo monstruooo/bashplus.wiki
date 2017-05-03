@@ -14,3 +14,8 @@ You start by sourcing bash+ functions
 
 ![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/src_func.jpg)
 
+When you first run any command, you are prompted for your API keys
+
+![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/dnsme_cfg.jpg)
+
+![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/domain_mk.jpg)
