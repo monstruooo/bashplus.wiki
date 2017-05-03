@@ -11,8 +11,8 @@ Contrary to the common misconception, integrating APIs into the Linux shell is v
 ***
 
 ### **Contents**
-### 1 Getting started
-### 2 Listing/Creating records
+### 1. Getting started
+### 2. Listing/Creating records
 
 ***
 
@@ -34,6 +34,8 @@ Next you list your domains and create a new domain
 
 As you could notice the new domain has become visible only after command _dyn updatedb_
 This is because bash+ works from local cache. When you list your domains for the first time, bash+ detects that there is no cache and downloads the list of domains from the API. However, once the cache is filled, _dnsme ls_ doesn't attempt to contact the API again and continues to use the cache until you issue command _dnsme updatedb_
+
+***
 
 ### **Listing/Creating records**
 
