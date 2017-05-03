@@ -22,7 +22,7 @@ If you want to enter your credentials again, run command _dyn cfg reset_
 
 Next you list your domains and create a new domain
 
-![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/domain_mk.jpg)
+![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/mk_domain.jpg)
 
 As you could notice the new domain has become visible only after command _dyn updatedb_
 This is because bash+ works from local cache. When you list your domains for the first time, bash+ detects that there is no cache and downloads the list of domains from the API. However, once the cache is filled, _dnsme ls_ doesn't attempt to contact the API again and continues to use the cache until you issue command _dnsme updatedb_
