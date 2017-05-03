@@ -72,3 +72,7 @@ For naked records, you need to specify their id to identify them
 ![](https://github.com/monstruooo/images/blob/master/dnsme/update_naked.jpg) 
 
 You can add id when working with any existing record, not only naked. This may even make the command run a bit faster
+
+***
+
+### **Deleting domains and records**
