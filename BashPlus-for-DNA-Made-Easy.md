@@ -41,3 +41,7 @@ This is because bash+ works from local cache. When you list your domains for the
 Next we create two A records, one of them naked. Notice that until _dnsme updatedb <domain>_ is run, new records are not listed. This is because _dnsme ls_ uses local cache
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
+
+Next we are adding a TXT and a CNAME. Notice how you can configure a different TTL than default
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/mk_TXT_CNAME.jpg)
