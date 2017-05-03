@@ -14,8 +14,10 @@ You start by sourcing bash+ functions
 
 ![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/src_func.jpg)
 
-When you first run any command, you are prompted for your API keys
+When you first run any command, you are prompted for your API keys. Your keys are then saved as variables inside your shell and will persist until your close the current shell session
 
 ![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/dnsme_cfg.jpg)
+
+If you want to enter your credentials again, run command _dyn cfg reset_
 
 ![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/domain_mk.jpg)
