@@ -23,13 +23,13 @@ You start by sourcing bash+ functions
 
 When you first run any command, you are prompted for your API keys. Your keys are then saved as variables inside your shell and will persist until your close the current shell session
 
-![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/dnsme_cfg.jpg)
+![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_cfg.jpg)
 
 If you want to enter your credentials again, run command _dyn cfg reset_
 
 Next you list your domains and create a new domain
 
-![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/mk_domain.jpg)
+![](https://github.com/monstruooo/images/blob/master/dnsme/mk_domain.jpg)
 
 As you could notice the new domain has become visible only after command _dyn updatedb_
 This is because bash+ works from local cache. When you list your domains for the first time, bash+ detects that there is no cache and downloads the list of domains from the API. However, once the cache is filled, _dnsme ls_ doesn't attempt to contact the API again and continues to use the cache until you issue command _dnsme updatedb_
@@ -40,4 +40,4 @@ This is because bash+ works from local cache. When you list your domains for the
 
 Next we create two A records, one of them naked. Notice that until _dnsme updatedb <domain>_ is run, new records are not listed. This is because _dnsme ls_ uses local cache
 
-![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/mk_A_records.jpg)
+![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
