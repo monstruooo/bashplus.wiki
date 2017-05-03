@@ -19,7 +19,7 @@ Contrary to the common misconception, integrating APIs into the Linux shell is v
 
 You start by sourcing bash+ functions
 
-![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/src_func.jpg)
+![](https://github.com/monstruooo/images/blob/master/dnsme/src_func.jpg)
 
 When you first run any command, you are prompted for your API keys. Your keys are then saved as variables inside your shell and will persist until your close the current shell session
 
