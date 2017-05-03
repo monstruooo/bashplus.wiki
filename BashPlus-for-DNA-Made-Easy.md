@@ -20,4 +20,9 @@ When you first run any command, you are prompted for your API keys. Your keys ar
 
 If you want to enter your credentials again, run command _dyn cfg reset_
 
+Next you list your domains and create a new domain
+
 ![](https://github.com/monstruooo/bashplus/blob/master/images/dnsme/domain_mk.jpg)
+
+As you could notice the new domain has become visible only after command _dyn updatedb_
+This is because bash+ works from local cache. When you list your domains for the first time
