@@ -65,3 +65,12 @@ You can add id when working with any existing record, not only naked. This may e
 ***
 
 ### **Deleting domains and records**
+
+You delete records by their ids. Notice again the use of _dnsme updatedb <domain>_ to refresh the list of records
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/rm_records.jpg)
+
+To delete domain, you run _dnsme domain rm <domain|domain id>_. 
+This command expects confirmation which you can easily simulate with bash redirection
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/rm_domain.jpg)
