@@ -1,6 +1,8 @@
 
 ### 1. Getting started
 ### 2. Listing/Creating records
+### 3. Updating records
+### 4. Deleting domains and records
 
 ***
 
