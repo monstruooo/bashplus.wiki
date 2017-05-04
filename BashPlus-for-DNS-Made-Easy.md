@@ -73,6 +73,8 @@ You delete records by their ids. Notice again the use of _dnsme updatedb <domain
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/rm_records.jpg)
 
+***
+
 ### **Working with _dnsme_api_**
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
