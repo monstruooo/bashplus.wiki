@@ -79,3 +79,5 @@ You delete records by their ids. Notice again the use of _dnsme updatedb <domain
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/res_json2bash.jpg)
