@@ -77,6 +77,8 @@ You delete records by their ids. Notice again the use of _dnsme updatedb <domain
 
 ### **Working with _dnsme_api_**
 
+To keep you away for trouble, bash+ doesn't have a command to delete domains. You have to do it manually in GUI. However, if you can easily issue your own API requests using bash+ _dyn api_ command. This is how you can do it.
+
 ![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
