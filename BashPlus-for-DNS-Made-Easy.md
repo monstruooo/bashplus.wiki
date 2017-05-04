@@ -76,3 +76,7 @@ To delete domain, you run _dnsme domain rm <domain|domain id>_.
 This command expects confirmation which you can simulate with bash redirection in scripts.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/rm_domain.jpg)
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
