@@ -2,7 +2,8 @@
 ### 1. Getting started
 ### 2. Listing/Creating records
 ### 3. Updating records
-### 4. Deleting domains and records
+### 4. Deleting records
+### 5. Working with _dnsme_api_
 
 ***
 
@@ -66,7 +67,7 @@ You can add id when working with any existing record, not only naked. This may e
 
 ***
 
-### **Deleting domains and records**
+### **Deleting records**
 
 You delete records by their ids. Notice again the use of _dnsme updatedb <domain>_ to refresh the list of records
 
@@ -77,6 +78,9 @@ This command expects confirmation which you can simulate with bash redirection i
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/rm_domain.jpg)
 
+### **Working with _dnsme_api_
+
 ![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
+
