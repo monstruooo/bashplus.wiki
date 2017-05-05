@@ -105,3 +105,14 @@ You can print the original json of Incapsula configuration using incap cat comma
 incap cat accounts will print the json of all your accounts
 
 ![](https://github.com/monstruooo/images/blob/master/incap/cat_accounts.png)
+
+incap cat sites will print jsons of all files. Not showing here
+
+incap cat sites <site id> or <site name> will print the json of that site
+
+![](https://github.com/monstruooo/images/blob/master/incap/cat_sites_site.png)
+
+
+incap cat sites <site id/domain> print configuration stored locally. If you want to be 100% sure that you are not missing any changes, for example done by other people thru Incapsula web site, use incap site status <site id>. This command will download the latest configuration of the site from Incapsula API
+
+Notes on incap updatedb
