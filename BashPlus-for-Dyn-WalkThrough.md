@@ -1,3 +1,5 @@
+# This page is still under construction
+
 Getting started with the bash+ Incapsula extension
 
 You start by sourcing files with bash+ functions
