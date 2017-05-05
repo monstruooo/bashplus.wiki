@@ -98,7 +98,7 @@ You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the
 
 Another variable set by _dnsme api_ is _res_. This variable contains the actual response from the API. 
 
-in the example below 
+in the example below, _res_ contains a json with the list of domains downloaded from the API by _dnsme updatedb>_ 
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/res.jpg)
 
