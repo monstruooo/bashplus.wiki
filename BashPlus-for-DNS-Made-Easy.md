@@ -5,6 +5,7 @@
 ### 4. Deleting records
 ### 5. Working with _dnsme_api_
 ### 6. More _dnsme_ features
+### 7. Rate limit
 
 ***
 
@@ -111,3 +112,7 @@ _dnsme cat_ and _dnsme cat \<domain>_ will print the list of domains or the reco
 These are original configuration jsons returned by the API. _dnsme cat_ works from the local cache. Use _dnsme updatedb_ to update the cache to see the latest changes.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_cat.jpg)
+
+***
+
+### **Rate Limit**
