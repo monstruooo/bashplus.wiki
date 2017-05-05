@@ -86,13 +86,13 @@ So instead of _dnsmeapi.pl_, you call function _dnsme api_.
 
 You don't need to specify the _-H accept:_ and _-H content-type_ headers because _dnsme api_ adds them automatically anyway. You only need to pass -X \<action> and -d \<data> parameters along with the url.
 
-According to the manual, the data part should look like {["<id>"]}. In reality, [<id>] works just as well.
+According to the manual, the data part should look like {["\<id>"]}. In reality, [\<id>] works just as well.
 
 While you can _grep_ the id from _dnsme ls_, bash+ has function _dnsme domain id_ that can do the same more easily.
  
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
-_-n $id_ is a bash trick to check if the variable has a value.
+_\[[ -n $id ]]_is a bash trick to check if the variable has a value.
 
 You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the command completed successfully.
 
