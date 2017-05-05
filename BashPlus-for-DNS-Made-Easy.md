@@ -98,7 +98,7 @@ You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the
 
 Another variable set by _dnsme api_ is _res_. This variable contains the actual response from the API. 
 
-in the example below, _res_ contains a json with the list of domains downloaded from the API by _dnsme updatedb>_ 
+in the example below, _res_ contains a json with the list of domains downloaded from the API by _dnsme updatedb_ 
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/res.jpg)
 
@@ -106,7 +106,7 @@ in the example below, _res_ contains a json with the list of domains downloaded 
 
 ### **More _dnsme_ features**
 
-_dnsme cat_ and _dnsme cat <domain>_ will print the list of domains or the records of a particular domain respectively.
+_dnsme cat_ and _dnsme cat \<domain>_ will print the list of domains or the records of a particular domain respectively.
 
 These are original configuration jsons returned by the API. _dnsme cat_ works from the local cache. Use _dnsme updatedb> to update the cache to see the latest changes.
 
