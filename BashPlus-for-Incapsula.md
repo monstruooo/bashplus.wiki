@@ -68,9 +68,11 @@ ids=$( incap ls accounts <account id> | egrep -o ^[0-9]+)
 
 And finally you run the entire command as:
 
-```for id in $ids ; do 
+```
+for id in $ids ; do 
     incap api  “site_id=${id}&param=tcp_pre_pooling&value=false”  /api/prov/v1/sites/performance/advanced
-done```
+done
+```
 
 Listing Incapsula sites,accounts and configuration 
 
