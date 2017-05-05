@@ -79,3 +79,22 @@ Listing Incapsula sites,accounts and configuration
 At the top level bash+ for Incapsula displays 4 pseudo directories: accounts, sites, origins and cache
 
 ![](https://github.com/monstruooo/images/blob/master/incap/incap_ls.png)
+
+
+You have already seen how to work with sites and accounts by now. 
+One additional command is incap ls sites <site id> prints a summary of the site configuration
+
+![](https://github.com/monstruooo/images/blob/master/incap/ls_sites_site.png)
+
+Origins work on the same principle as accounts. There is a list of all origins your sites point to. 
+
+![](https://github.com/monstruooo/images/blob/master/incap/ls_origins.png)
+
+You can also print all sites that point to a certain IP or hostname. 
+This is useful when you need to get the ids of all sites that should be migrated from one data center to another
+
+`incap ls origins <origin>`
+
+![](https://github.com/monstruooo/images/blob/master/incap/ls_origins_origin.png)
+
+
