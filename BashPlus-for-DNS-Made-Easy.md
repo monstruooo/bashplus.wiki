@@ -106,7 +106,7 @@ in the example below, _res_ contains a json with the list of domains downloaded 
 
 ### **More _dnsme_ features**
 
-_dnsme cat_ and _dnsme cat \<domain>_ will print the list of domains or the records of a particular domain respectively.
+_dnsme cat_ and _dnsme cat \<domain>_ will print the list of domains or the records of a particular domain respectively in raw json format.
 
 These are original configuration jsons returned by the API. _dnsme cat_ works from the local cache. Use _dnsme updatedb_ to update the cache to see the latest changes.
 
