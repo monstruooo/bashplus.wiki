@@ -94,12 +94,20 @@ While you can _grep_ the id from _dnsme ls_, bash+ has function _dnsme domain id
 
 _-n $id_ is a bash trick to check if the variable has a value.
 
-You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the command completed successfully
+You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the command completed successfully.
+
+Another variable set by _dnsme api_ is _res_. This variable contains the actual response from the API. 
+
+in the example below 
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/res.jpg)
 
 ***
 
 ### **More _dnsme_ features**
+
+_dnsme cat_ and _dnsme cat <domain>_ will print the list of domains or the records of a particular domain respectively.
+
+These are original configuration jsons returned by the API. _dnsme cat_ works from the local cache. Use _dnsme updatedb> to update the cache to see the latest changes.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_cat.jpg)
