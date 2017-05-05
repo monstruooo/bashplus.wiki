@@ -81,7 +81,9 @@ To keep you away for trouble, bash+ doesn't have a command to delete domains. Yo
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
 
-
+So instead of _dnsmeapi.pl_, you call function _dnsme api_. 
+You don't need to specify the _-H accept:_ and _-H content-type_ headers because _dnsme api_ adds them automatically anyway. You only need to pass -X <action> and -d <data> parameters along with the url.
+ 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
 
