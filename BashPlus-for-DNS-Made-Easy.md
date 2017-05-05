@@ -81,6 +81,7 @@ To keep you away for trouble, bash+ doesn't have a command to delete domains. Yo
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
 
+
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
 
