@@ -4,6 +4,7 @@
 ### 3. Updating records
 ### 4. Deleting records
 ### 5. Working with _dnsme_api_
+### 6. More _dnsme_ features
 
 ***
 
@@ -96,5 +97,9 @@ _-n $id_ is a bash trick to check if the variable has a value.
 You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the command completed successfully
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/res.jpg)
+
+***
+
+### **More _dnsme_ features**
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_cat.jpg)
