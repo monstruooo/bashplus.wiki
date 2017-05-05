@@ -59,3 +59,21 @@ You can list your sites and their configuration using command incap ls. For this
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_accounts.png)
 
+Next, you run incap ls accounts <account id> and receive the list of all sites under that account
+
+![](https://github.com/monstruooo/images/blob/master/incap/ls_accounts_account.png)
+
+To save all site ids into the variable , you run:
+ids=$( incap ls accounts <account id> | egrep -o ^[0-9]+)
+
+And finally you run the entire command as:
+
+for id in $ids ; do 
+    incap api  “site_id=${id}&param=tcp_pre_pooling&value=false”  /api/prov/v1/sites/performance/advanced
+done
+
+Listing Incapsula sites,accounts and configuration 
+
+At the top level bash+ for Incapsula displays 4 pseudo directories: accounts, sites, origins and cache
+
+![](https://github.com/monstruooo/images/blob/master/incap/incap_ls.png)
