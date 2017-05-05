@@ -97,4 +97,11 @@ This is useful when you need to get the ids of all sites that should be migrated
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_origins_origin.png)
 
+`incap ls origins` is not only easier to work with. incap ls sites/accounts truncates long hostnames to keep the output in a table. incap ls origins <origin ip/hostname> will output exactly the sites you need with no place for errors
+
+Printing original configuration json with incap cat 
 
+You can print the original json of Incapsula configuration using incap cat command
+incap cat accounts will print the json of all your accounts
+
+![](https://github.com/monstruooo/images/blob/master/incap/cat_accounts.png)
