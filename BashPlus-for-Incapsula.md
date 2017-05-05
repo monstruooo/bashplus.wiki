@@ -29,3 +29,33 @@ There is no site whose name or origin includes oskar at this point.
 Next, lets create a new Incapsula site using command incap site mk 
 
 ![](https://github.com/monstruooo/images/blob/master/incap/site_mk.png)
+
+This time when we filter incap ls sites with grep, the new site shows up
+
+
+
+Introduction into bash+ for Incapsula by example
+
+This is a real world case of the Incapsula extension of bash+ in action. 
+
+The request came to disable TCP-pre-pooling on all sites under a certain Incapsula account (Incapsula account is a group of sites). 
+
+So you go to Incapsula online [API Doc Manual](https://my.incapsula.com/api/docs/v1/sites) and find relevant instructions
+
+![](https://github.com/monstruooo/images/blob/master/incap/api_guide.png)
+
+Basically, to disable pre pooling you need to send a POST request to https://my.incapsula.com/api/prov/v1/sites/performance/advanced 
+
+Your request should look like this:
+api_id=<Your API id>&api_key=<Your API key>&site_id=<Your site id>&param=tcp_pre_pooling&value=false
+
+To run such a request you use command incap api. The command simplifies your task. You only need to copy relevant arguments from the API Manual. Your command would look like this:
+
+incap api  “site_id=<Your site id>&param=tcp_pre_pooling&value=false”  /api/prov/v1/sites/performance/advanced
+
+The only parameter missing with this command is the site id. In the next page you will find the ids of all sites of that account
+
+You can list your sites and their configuration using command incap ls. For this example,  you run incap ls accounts to receive the list of your accounts
+
+![](https://github.com/monstruooo/images/blob/master/incap/ls_accounts.png)
+
