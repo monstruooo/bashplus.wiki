@@ -31,7 +31,7 @@ This is because bash+ works from local cache. When you list your domains for the
 
 ### **Listing/Creating records**
 
-Next we create two A records, one of them naked. Notice that until _dnsme updatedb <domain>_ is run, new records are not listed. This is because _dnsme ls_ uses local cache
+Next we create two A records, one of them naked. Notice that until _dnsme updatedb \<domain>_ is run, new records are not listed. This is because _dnsme ls_ uses local cache
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
 
@@ -70,7 +70,7 @@ You can add id when working with any existing record, not only naked. This may e
 
 ### **Deleting records**
 
-You delete records by their ids. Notice again the use of _dnsme updatedb <domain>_ to refresh the list of records
+You delete records by their ids. Notice again the use of _dnsme updatedb \<domain>_ to refresh the list of records
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/rm_records.jpg)
 
@@ -84,7 +84,7 @@ To keep you away for trouble, bash+ doesn't have a command to delete domains. Yo
 
 So instead of _dnsmeapi.pl_, you call function _dnsme api_. 
 
-You don't need to specify the _-H accept:_ and _-H content-type_ headers because _dnsme api_ adds them automatically anyway. You only need to pass -X <action> and -d <data> parameters along with the url.
+You don't need to specify the _-H accept:_ and _-H content-type_ headers because _dnsme api_ adds them automatically anyway. You only need to pass -X \<action> and -d \<data> parameters along with the url.
 
 According to the manual, the data part should look like {["<id>"]}. In reality, [<id>] works just as well.
 
