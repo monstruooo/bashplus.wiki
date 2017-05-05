@@ -10,17 +10,17 @@ Once you have the functions in your shell and you run the command incap for the 
 
 ![](https://github.com/monstruooo/images/blob/master/incap/incap_cfg.png)
 
-Finally, you download your Incapsula configuration by running command _incap updatedb_
+Finally, you download your Incapsula configuration by running command `incap updatedb`
 
 ![](https://github.com/monstruooo/images/blob/master/incap/incap_updatedb.png)
 
-incap updateb will be explained in more detail later in one of the next sections 
+`incap updatedb` will be explained in more detail later in one of the next sections 
 
-Once the Incapsula configuration downloaded, you can list all your sites by running incap ls sites
+Once the Incapsula configuration downloaded, you can list all your sites by running `incap ls sites`
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_sites.png)
 
-You can filter the list using grep. 
+You can filter the list using `grep`. 
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_sites-grep_oskar.png)
 
