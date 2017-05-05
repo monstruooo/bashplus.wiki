@@ -92,7 +92,7 @@ While you can _grep_ the id from _dnsme ls_, bash+ has function _dnsme domain id
  
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
-_\[[ -n $id ]]_is a bash trick to check if the variable has a value.
+_-n $id_is a bash trick to check if the variable has a value.
 
 You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the command completed successfully.
 
