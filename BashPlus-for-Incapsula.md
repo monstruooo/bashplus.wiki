@@ -4,9 +4,9 @@ Summary:
 1. [Getting started with the bash+ Incapsula extension](#getting-started)
 2. [Introduction into bash+ for Incapsula by example](#introduction-into-bash-for-incapsula-by-example)
 3. [Listing Incapsula sites, accounts and configuration](#listing-incapsula-sitesaccounts-and-configuration)
-4. Printing original configuration json 
-5. Notes on incap updatedb
-6. Making API requests with incap api
+4. [Printing original configuration json](#printing-original-configuration-json-with-incap-cat)
+5. [Notes on incap updatedb](#making-api-requests-with-incap-api)
+6. [Making API requests with incap api](#additional-commands)
 
 ***
 
@@ -113,7 +113,7 @@ This is useful when you need to get the ids of all sites that should be migrated
 
 ***
 
-### **Printing original configuration json with incap cat **
+###**Printing original configuration json with incap cat**
 
 You can print the original json of Incapsula configuration using incap cat command
 incap cat accounts will print the json of all your accounts
