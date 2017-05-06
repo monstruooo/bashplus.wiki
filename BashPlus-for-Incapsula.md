@@ -58,24 +58,24 @@ Basically, to disable pre pooling you need to send a POST request to `https://my
 
 Your request should look like this:
 
-`api_id=<Your API id>&api_key=\<Your API key>&site_id=\<Your site id>&param=tcp_pre_pooling&value=false`
+`api_id=<Your API id>&api_key=<Your API key>&site_id=<Your site id>&param=tcp_pre_pooling&value=false`
 
-To run such a request you use command incap api. The command simplifies your task. You only need to copy relevant arguments from the API Manual. Your command would look like this:
+To run such a request you use command `incap api`. The command simplifies your task. You only need to copy relevant arguments from the API Manual. Your command would look like this:
 
-incap api  “site_id=<Your site id>&param=tcp_pre_pooling&value=false”  /api/prov/v1/sites/performance/advanced
+`incap api  “site_id=<Your site id>&param=tcp_pre_pooling&value=false”  /api/prov/v1/sites/performance/advanced`
 
 The only parameter missing with this command is the site id. In the next page you will find the ids of all sites of that account
 
-You can list your sites and their configuration using command incap ls. For this example,  you run incap ls accounts to receive the list of your accounts
+You can list your sites and their configuration using command `incap ls`. For this example,  you run `incap ls accounts` to receive the list of your accounts
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_accounts.png)
 
-Next, you run incap ls accounts <account id> and receive the list of all sites under that account
+Next, you run `incap ls accounts <account id>` and receive the list of all sites under that account
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_accounts_account.png)
 
 To save all site ids into the variable , you run:
-ids=$( incap ls accounts <account id> | egrep -o ^[0-9]+)
+`ids=$( incap ls accounts <account id> | egrep -o ^[0-9]+)`
 
 And finally you run the entire command as:
 
