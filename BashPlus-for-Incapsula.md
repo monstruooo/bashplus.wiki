@@ -1,6 +1,6 @@
 # This page is still under construction
 
-Summary:
+**Summary:**
 - [Getting started with the bash+ Incapsula extension](#getting-started)
 - [Introduction into bash+ for Incapsula by example](#introduction-into-bash-for-incapsula-by-example)
 - [Listing Incapsula sites, accounts and configuration](#listing-incapsula-sitesaccounts-and-configuration)
