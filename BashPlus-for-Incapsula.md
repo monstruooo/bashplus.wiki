@@ -113,7 +113,7 @@ This is useful when you need to get the ids of all sites that should be migrated
 
 ***
 
-###**Printing original configuration json with incap cat**
+### **Printing original configuration json with incap cat**
 
 You can print the original json of Incapsula configuration using incap cat command
 incap cat accounts will print the json of all your accounts
