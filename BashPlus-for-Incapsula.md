@@ -111,7 +111,9 @@ This is useful when you need to get the ids of all sites that should be migrated
 
 `incap ls origins` is not only easier to work with. incap ls sites/accounts truncates long hostnames to keep the output in a table. incap ls origins <origin ip/hostname> will output exactly the sites you need with no place for errors
 
-Printing original configuration json with incap cat 
+***
+
+### **Printing original configuration json with incap cat **
 
 You can print the original json of Incapsula configuration using incap cat command
 incap cat accounts will print the json of all your accounts
@@ -141,7 +143,9 @@ Two, when you delete a site using command incap site rm <site id>, the site is d
 
 ![](https://github.com/monstruooo/images/blob/master/incap/set_ip-site_rm.png)
 
-Making API requests with incap api
+***
+
+### **Making API requests with incap api**
 
 You have already seen that incap api is evoked as incap api <post data> <url/uri>
 It’s important to keep in mind that  incap api doesn’t print output on success. It only prints error messages when requests fail.
@@ -162,7 +166,9 @@ On errors incap api prints res_code, the history list of the last 10 functions i
 
 ![](https://github.com/monstruooo/images/blob/master/incap/api_error.png)
 
-Additional commands
+***
+
+### **Additional commands**
 
 ![](https://github.com/monstruooo/images/blob/master/incap/site_id-purge_cache.png)
 
