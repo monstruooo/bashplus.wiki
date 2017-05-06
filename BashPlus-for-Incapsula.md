@@ -62,9 +62,9 @@ api_id=<Your API id>&api_key=<Your API key>&site_id=<Your site id>&param=tcp_pre
 ```
 
 To run such a request you use command `incap api`. The command simplifies your task. You only need to copy relevant arguments from the API Manual. Your command would look like this:
-
-`incap api “site_id=<Your site id>&param=tcp_pre_pooling&value=false” /api/prov/v1/sites/performance/advanced`
-
+```
+incap api “site_id=<Your site id>&param=tcp_pre_pooling&value=false” /api/prov/v1/sites/performance/advanced
+```
 The only parameter missing with this command is the site id. In the next page you will find the ids of all sites of that account
 
 You can list your sites and their configuration using command `incap ls`. For this example,  you run `incap ls accounts` to receive the list of your accounts
@@ -76,8 +76,9 @@ Next, you run `incap ls accounts <account id>` and receive the list of all sites
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_accounts_account.png)
 
 To save all site ids into the variable , you run:
-`ids=$( incap ls accounts <account id> | egrep -o ^[0-9]+)`
-
+```
+ids=$( incap ls accounts <account id> | egrep -o ^[0-9]+)
+```
 And finally you run the entire command as:
 
 ```
@@ -110,27 +111,28 @@ This is useful when you need to get the ids of all sites that should be migrated
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_origins_origin.png)
 
-`incap ls origins` is not only easier to work with. incap ls sites/accounts truncates long hostnames to keep the output in a table. incap ls origins <origin ip/hostname> will output exactly the sites you need with no place for errors
+`incap ls origins` is not only easier to work with. incap ls sites/accounts truncates long hostnames to keep the output in a table. `incap ls origins <origin ip/hostname>` will output exactly the sites you need with no place for errors
 
 ***
 
 ### **Printing original configuration json with incap cat**
 
-You can print the original json of Incapsula configuration using incap cat command
+You can print the original json of Incapsula configuration using `incap cat` command
 incap cat accounts will print the json of all your accounts
 
 ![](https://github.com/monstruooo/images/blob/master/incap/cat_accounts.png)
 
 incap cat sites will print jsons of all files. Not showing here
 
-incap cat sites <site id> or <site name> will print the json of that site
+`incap cat sites <site id>` or `<site name>` will print the json of that site
 
 ![](https://github.com/monstruooo/images/blob/master/incap/cat_sites_site.png)
 
+`incap cat sites <site id/domain>` print configuration stored locally. If you want to be 100% sure that you are not missing any changes, for example done by other people thru Incapsula web site, use `incap site status <site id>`. This command will download the latest configuration of the site from Incapsula API
 
-incap cat sites <site id/domain> print configuration stored locally. If you want to be 100% sure that you are not missing any changes, for example done by other people thru Incapsula web site, use incap site status <site id>. This command will download the latest configuration of the site from Incapsula API
+***
 
-Notes on incap updatedb
+### **Notes on incap updatedb**
 
 Incapsula identifies all sites by their ids and not by their names. At the moment, Incapsula API doesn’t have a command that can query the site id by the site’s name. Instead, you should download the entire configuration of all your sites to be able to map names to ids.
 
