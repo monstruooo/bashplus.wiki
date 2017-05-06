@@ -62,7 +62,7 @@ Your request should look like this:
 
 To run such a request you use command `incap api`. The command simplifies your task. You only need to copy relevant arguments from the API Manual. Your command would look like this:
 
-`incap api  “site_id=<Your site id>&param=tcp_pre_pooling&value=false”  /api/prov/v1/sites/performance/advanced`
+`incap api “site_id=<Your site id>&param=tcp_pre_pooling&value=false” /api/prov/v1/sites/performance/advanced`
 
 The only parameter missing with this command is the site id. In the next page you will find the ids of all sites of that account
 
@@ -93,9 +93,8 @@ At the top level bash+ for Incapsula displays 4 pseudo directories: accounts, si
 
 ![](https://github.com/monstruooo/images/blob/master/incap/incap_ls.png)
 
-
 You have already seen how to work with sites and accounts by now. 
-One additional command is incap ls sites <site id> prints a summary of the site configuration
+One additional command is `incap ls sites <site id>` prints a summary of the site configuration
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_sites_site.png)
 
