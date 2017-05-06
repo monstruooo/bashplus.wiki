@@ -42,9 +42,9 @@ Next, lets create a new Incapsula site using command incap site mk
 
 This time when we filter incap ls sites with grep, the new site shows up
 
+***
 
-
-Introduction into bash+ for Incapsula by example
+### **Introduction into bash+ for Incapsula by example**
 
 This is a real world case of the Incapsula extension of bash+ in action. 
 
