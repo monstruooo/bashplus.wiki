@@ -125,7 +125,7 @@ You can print the original json of Incapsula configuration using `incap cat` com
 
 `incap cat sites` will print jsons of all files. Not showing here
 
-`incap cat sites <site id>` or `<site name>` will print the json of that site
+`incap cat sites <site id/domain>` will print the json of that site
 
 ![](https://github.com/monstruooo/images/blob/master/incap/cat_sites_site.png)
 
