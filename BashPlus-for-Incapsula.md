@@ -1,7 +1,7 @@
 # This page is still under construction
 
 Summary:
-1. [Getting started with the bash+ Incapsula extension](getting-started)
+1. [Getting started with the bash+ Incapsula extension](https://github.com/monstruooo/bashplus/wiki/BashPlus-for-Incapsula#getting-started)
 2. Introduction into bash+ for Incapsula by example
 3. Listing Incapsula sites,accounts and configuration
 4. Printing original configuration json 
