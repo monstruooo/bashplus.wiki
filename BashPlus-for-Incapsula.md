@@ -36,11 +36,11 @@ You can filter the list using `grep`.
 
 There is no site whose name or origin includes oskar at this point.
 
-Next, lets create a new Incapsula site using command incap site mk 
+Next, lets create a new Incapsula site using command `incap site mk`
 
 ![](https://github.com/monstruooo/images/blob/master/incap/site_mk.png)
 
-This time when we filter incap ls sites with grep, the new site shows up
+This time when we filter `incap ls sites` with `grep`, the new site shows up
 
 ***
 
