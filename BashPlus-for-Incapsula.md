@@ -57,8 +57,9 @@ So you go to Incapsula online [API Doc Manual](https://my.incapsula.com/api/docs
 Basically, to disable pre pooling you need to send a POST request to `https://my.incapsula.com/api/prov/v1/sites/performance/advanced` 
 
 Your request should look like this:
-
-`api_id=<Your API id>&api_key=<Your API key>&site_id=<Your site id>&param=tcp_pre_pooling&value=false`
+```
+api_id=<Your API id>&api_key=<Your API key>&site_id=<Your site id>&param=tcp_pre_pooling&value=false
+```
 
 To run such a request you use command `incap api`. The command simplifies your task. You only need to copy relevant arguments from the API Manual. Your command would look like this:
 
