@@ -1,12 +1,12 @@
 # This page is still under construction
 
 Summary:
-Getting started with the bash+ Incapsula extension
-Introduction into bash+ for Incapsula by example
-Listing Incapsula sites,accounts and configuration
-Printing original configuration json 
-Notes on incap updatedb
-Making API requests with incap api
+1 Getting started with the bash+ Incapsula extension
+2. Introduction into bash+ for Incapsula by example
+3. Listing Incapsula sites,accounts and configuration
+4. Printing original configuration json 
+5. Notes on incap updatedb
+6. Making API requests with incap api
 
 ***
 
