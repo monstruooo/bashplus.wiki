@@ -8,9 +8,9 @@ Printing original configuration json
 Notes on incap updatedb
 Making API requests with incap api
 
-````
+***
 
-### **Getting started**
+**Getting started**
 
 You start by sourcing bash+ functions
 
