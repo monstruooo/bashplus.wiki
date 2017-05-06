@@ -1,5 +1,3 @@
-# This page is still under construction
-
 **Summary:**
 - [Getting started with the bash+ Incapsula extension](#getting-started)
 - [Introduction into bash+ for Incapsula by example](#introduction-into-bash-for-incapsula-by-example)
