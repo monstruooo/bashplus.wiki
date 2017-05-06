@@ -119,7 +119,7 @@ This is useful when you need to get the ids of all sites that should be migrated
 ### **Printing original configuration json with incap cat**
 
 You can print the original json of Incapsula configuration using `incap cat` command
-incap cat accounts will print the json of all your accounts
+`incap cat accounts` will print the json of all your accounts
 
 ![](https://github.com/monstruooo/images/blob/master/incap/cat_accounts.png)
 
@@ -143,7 +143,7 @@ It’s a good practice to sync your Incapsula configuration every once in a whil
 
 First of all, when you create or modify a site, Incapsula API returns the updated configuration in a json format. incap api automatically detects if the response contains the site configuration and updates your cache.
 
-Two, when you delete a site using command incap site rm <site id>, the site is deleted from your local cache as well. Below is a few examples:
+Two, when you delete a site using command `incap site rm <site id>`, the site is deleted from your local cache as well. Below is a few examples:
 
 ![](https://github.com/monstruooo/images/blob/master/incap/set_ip-site_rm.png)
 
@@ -151,22 +151,22 @@ Two, when you delete a site using command incap site rm <site id>, the site is d
 
 ### **Making API requests with incap api**
 
-You have already seen that incap api is evoked as incap api <post data> <url/uri>
+You have already seen that incap api is evoked as `incap api <post data> <url/uri>`
 It’s important to keep in mind that  incap api doesn’t print output on success. It only prints error messages when requests fail.
 
-If you do need access to the output of the request, it’s stored in a special reserved variable called res. 
+If you do need access to the output of the request, it’s stored in a special reserved variable called `res`. 
 In the example below we access this variable to read the TXT record for ssl validation.
 
 ![](https://github.com/monstruooo/images/blob/master/incap/ls_sites_site-echo_res.png)
 
-Another variable res_code saves the exit code of the last  incap api call. 
-res_code can have the following values:
+Another variable `res_code` saves the exit code of the last `incap api` call. 
+`res_code` can have the following values:
 0 - Success
 1 - API returned error
 2 - Request failed and the error message received  is not json. Most likely you misspelled the url and the response is an html page
 10+ - Error codes of curl program which bash+ uses for requests. They are calculated by adding 10 to the original exit code of curl
 
-On errors incap api prints res_code, the history list of the last 10 functions including the last request and the arguments of the last request
+On errors `incap api` prints `res_code`, the history list of the last 10 functions including the last request and the arguments of the last request
 
 ![](https://github.com/monstruooo/images/blob/master/incap/api_error.png)
 
@@ -176,7 +176,7 @@ On errors incap api prints res_code, the history list of the last 10 functions i
 
 ![](https://github.com/monstruooo/images/blob/master/incap/site_id-purge_cache.png)
 
-bash+ also provides some auxiliary functions, such as json2bash for reformatting json in case you may find it more comfortable to work with json 
+bash+ also provides some auxiliary functions, such as `json2bash` for reformatting json in case you may find it more comfortable to work with json 
 
 ![](https://raw.github.com/monstruooo/images/master/incap/ssl-echo_res.png)
 
