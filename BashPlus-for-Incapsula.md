@@ -161,10 +161,10 @@ In the example below we access this variable to read the TXT record for ssl vali
 
 Another variable `res_code` saves the exit code of the last `incap api` call. 
 `res_code` can have the following values:
-0 - Success
-1 - API returned error
-2 - Request failed and the error message received  is not json. Most likely you misspelled the url and the response is an html page
-10+ - Error codes of curl program which bash+ uses for requests. They are calculated by adding 10 to the original exit code of curl
+- 0 - Success
+- 1 - API returned error
+- 2 - Request failed and the error message received  is not json. Most likely you misspelled the url and the response is an html page
+- 10+ - Error codes of curl program which bash+ uses for requests. They are calculated by adding 10 to the original exit code of curl
 
 On errors `incap api` prints `res_code`, the history list of the last 10 functions including the last request and the arguments of the last request
 
