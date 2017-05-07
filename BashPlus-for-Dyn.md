@@ -23,6 +23,7 @@ Once you have the functions in your shell and you run the first DynDNS command (
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/cfg.png)
 
 ***
+
 ### **Listing/Searching/Creating domains**
 
 You can list all domains in your account with the command dyn ls
@@ -33,8 +34,28 @@ Now lets create a new domain. Notice the use of grep to filter domains. Bash+ is
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/mk_domain.png)
 
+***
+
+### **Creating records**
+
 Next, we populate the newly created domain with some records.
 
 Creating a naked A record
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/record_mk_A.png)
+
+Creating a cname 
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/record_mk_cname.png)
+
+Created a naked text record and listing that record by its id to see all its values
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/record_mk_txt.png)
+
+***
+
+### **Updating existing records**
+
+You can also update existing records, using the same command `dyn record mk`
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/record_update.png)
