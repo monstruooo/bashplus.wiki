@@ -87,3 +87,19 @@ To delete records, run `dyn rm <domain> <record1 id> <record2 id> ...`
 Multiple records can be specified at the same time
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/rm_records.png)
+
+To delete domain, run dyn domain rm <domain>. For example dyn domain rm oskar-test.com
+
+This command asks for confirmation. In case you are running it in a script, use regular bash redirection to simulate user input
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/rm_domain.png)
+
+***
+
+### **Custom API requests**
+
+The command “record add” above can process records of the type A, CNAME and TXT. It doesn’t work with MX or SRV records. However, you can take advantage of bash+ functions to easily create your own requests to the API. 
+
+Bash+ has function dyn_api to access API that can be also evoked as dyn api
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/api_syntax.png)
