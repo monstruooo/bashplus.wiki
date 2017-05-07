@@ -93,13 +93,13 @@ While you can _grep_ the id from _dnsme ls_, bash+ has function _dnsme domain id
  
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
-_-n $id_is a bash trick to check if the variable has a value.
+`[[ -n $id ]]` is a bash trick to check if the variable has a value.
 
-You can check the result of _dnsme api_ thru variable _res_code_. If it's 0, the command completed successfully.
+You can check the result of `dnsme api` thru variable `res_code`. If it's 0, the command completed successfully.
 
-Another variable set by _dnsme api_ is _res_. This variable contains the actual response from the API. 
+Another variable set by `dnsme api` is `res`. This variable contains the actual response from the API. 
 
-in the example below, _res_ contains a json with the list of domains downloaded from the API by _dnsme updatedb_ 
+in the example below, `res` contains a json with the list of domains downloaded from the API by `dnsme updatedb` 
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/res.jpg)
 
@@ -107,7 +107,7 @@ in the example below, _res_ contains a json with the list of domains downloaded 
 
 ### **More `dnsme` features**
 
-`dnsme cat` and `dnsme cat \<domain>` will print the list of domains or the records of a particular domain respectively in raw json format.
+`dnsme cat` and `dnsme cat <domain>` will print the list of domains or the records of a particular domain respectively in raw json format.
 
 These are original configuration jsons returned by the API. `dnsme cat` works from the local cache. Use `dnsme updatedb` to update the cache to see the latest changes.
 
