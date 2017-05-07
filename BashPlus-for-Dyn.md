@@ -7,7 +7,7 @@ Summary:
 - Listing/filtering domain records
 - Deleting domains/records
 - [Updating existing records](#updating-existing-records)
-- Custom API requests
+- [Custom API requests](#custom-api-requests)
 - Appendix A. Notes for scripters
 
 ***
