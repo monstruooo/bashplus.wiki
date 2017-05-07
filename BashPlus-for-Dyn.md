@@ -26,11 +26,11 @@ Once you have the functions in your shell and you run the first DynDNS command (
 
 ### **Listing/Searching/Creating domains**
 
-You can list all domains in your account with the command dyn ls
+You can list all domains in your account with the command `dyn ls`
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_ls.png)
 
-Now lets create a new domain. Notice the use of grep to filter domains. Bash+ is still bash. You are working with DynDNS in shell
+Now lets create a new domain. Notice the use of `grep` to filter domains. All standard bash tools are available to you in bash+
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/mk_domain.png)
 
@@ -61,11 +61,11 @@ You can also update existing records, using the same command `dyn record mk`
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/record_has_name_update.png)
 
 Updating naked records is more tricky. You should incorporate the record id in your command.
-You do it using a special <id>/@ notation 
+You do it using a special `<id>/@` notation 
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/record_naked_update.png)
 
-You can use <record id>/<record name> notation to update normal records too. This would make your commands run faster when updating existing records
+You can use `<record id>/<record name>` notation to update normal records too. This would make your commands run faster when updating existing records
 
 ***
 
@@ -88,7 +88,7 @@ Multiple records can be specified at the same time
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/rm_records.png)
 
-To delete domain, run dyn domain rm <domain>. For example dyn domain rm oskar-test.com
+To delete domain, run `dyn domain rm <domain>`. For example `dyn domain rm oskar-test.com`
 
 This command asks for confirmation. In case you are running it in a script, use regular bash redirection to simulate user input
 
@@ -98,26 +98,28 @@ This command asks for confirmation. In case you are running it in a script, use 
 
 ### **Custom API requests**
 
-The command “record add” above can process records of the type A, CNAME and TXT. It doesn’t work with MX or SRV records. However, you can take advantage of bash+ functions to easily create your own requests to the API. 
+The command `dyn record mk` above can process records of the type A, CNAME and TXT. It doesn’t work with MX or SRV records. However, you can take advantage of bash+ functions to easily create your own requests to the API. 
 
-Bash+ has function dyn_api to access API that can be also evoked as dyn api
+Bash+ has function `dyn_api` to access API that can be also evoked as `dyn api`
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_api_func.png)
 
-dyn_api  takes care of some aspects such as initiating and maintaining the authorization token. 
+`dyn_api`  takes care of some aspects such as initiating and maintaining the authorization token. 
 You only need to complete your request with relevant arguments to curl 
 
-So lets take as an example creating an MX record
-From the online API manual
+So lets take as an example creating an MX record.
+From the online API manual:
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/api_syntax.png)
 
-HTTP Action POST means that your request should include -X POST switch   
+HTTP Action POST means that your request should include `-X POST` switch   
+```
 dyn api -X POST 
-
-You provide arguments with switch --data
+```
+You provide arguments with switch `--data`
+```
 dyn api -X POST --data <arguments>
-
+```
 API expects arguments in the json format. 
 You can use bash+ args2json function to easily construct the json
 For your MX record,  args2json would look like this:
