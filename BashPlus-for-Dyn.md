@@ -1,7 +1,7 @@
 # This page is still under construction
 
 Summary:
-- Activating the Bash+ DynDNS extension
+- [Activating the Bash+ DynDNS extension](#getting-started-with-bash)
 - Listing/Searching/Creating domains
 - Creating records
 - Listing/filtering domain records
@@ -12,7 +12,7 @@ Summary:
 
 ***
 
-### **Getting started with the bash+ Incapsula extension**
+### **Getting started with bash+**
 
 You start by sourcing files with bash+ functions
 
