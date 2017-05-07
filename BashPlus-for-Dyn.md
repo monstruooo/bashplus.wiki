@@ -156,3 +156,15 @@ The following error codes are returned by dyn api. You can use them to identify 
 - 1 - The API informed you that your request failed
 - 2 - The request failed and the response is not in json format (DynDNS responds to certain errors with html pages)
 - 10+ Curl failed and res contains the curl error message. All curl error codes are recalculated by adding 10 
+
+Normally dyn api provides no output besides printing  error messages to stderr if the request failed. 
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_api_errors.png)
+
+Since dyn api doesn’t return output, you don’t pipe or save to variables the output of  your requests. If you have just run a request to API using dyn api command, its  output is stored in the variable res. Errors are also saved into this variable in case you want to see the complete response of a failed request
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/echo_res.png)
+
+If you want to  view or process the response from the API in a more friendly format, you can pipe the variable res thru  the function json2bash provided by bash+ 
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/json2bash.png)
