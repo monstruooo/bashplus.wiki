@@ -103,3 +103,56 @@ The command “record add” above can process records of the type A, CNAME and 
 Bash+ has function dyn_api to access API that can be also evoked as dyn api
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/api_syntax.png)
+
+HTTP Action POST means that your request should include -X POST switch   
+dyn api -X POST 
+
+You provide arguments with switch --data
+dyn api -X POST --data <arguments>
+
+API expects arguments in the json format. 
+You can use bash+ args2json function to easily construct the json
+For your MX record,  args2json would look like this:
+args2json rdata.preference=0 rdata.exchange=mail.oskar-test.com ttl=14400
+
+And this is the json for API you receive from args2json: 
+```
+{"rdata":{"preference":0,"exchange":"mail.oskar-test.com"},"ttl":14400}
+```
+In the screenshot below I first save the output of args2json to a variable and then use this variable in my command.
+
+The last parameter to dyn_api is the url you send your request to
+
+In the screenshot below it all comes together as we create the MX record. 
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/mk_record_MX.png)
+
+Immediately after the record is created you run command dyn publish changes <domain>. Until you run this command, your configuration changes such as new/updated records are not applied
+
+The format <command1 > && <command2> in bash means that command2 only runs if command1 finished successfully 
+
+***
+
+### **Appendix A. Notes for scripters**
+
+Bash+ takes care of several aspects of accessing DynDNS:
+- Token management
+- Publishing changes
+
+Basically whenever you use bash+ dyndns extensions, an authorization token is automatically requested and kept alive. Bash+ functions don’t delete the ticket after completing their requests. However, DynDNS considers it a good practice to close the ticket when the task is completed. In case you want to close the ticket, use dyn token kill command.
+
+Sometimes you may want to run asynchronous requests to API with different tokens to avoid the rate limit (5 requests/second). In this case you would run your requests in subshells at the background. To cause bash+ to request a ticket for your subshell, localize variables dyn_token and dyn_token_ts after you start the subshell and then run dyn token get to request new token for the subshell. You can close the ticket with dyn token kill command at the end of the subshell.  Here is an example from one of the bash+ functions
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_token_kill.png)
+
+Another aspect to consider is the publishing of changes. Most API commands of DynDNS only submit their changes to the API without actually implementing them. You need to send a publish command to activate the new configuration. Keep in mind that if you delete the authorization token, all updates submitted using this token are lost. You need to publish your changes before you close the token
+
+Bash+ has two commands dyn publish zone <domain> for newly created domains and dyn publish changes <domain> to publish new/updated records.
+
+All commands that add/update domain/records that come with bash+ publish changes after every API request. In case you work with many records in the same domain, you may prefer to save on requests and  first submit all your changes using dyn_api command and only then publish them. 
+
+The following error codes are returned by dyn api. You can use them to identify the source of error and also to know what kind of output is saved in res variable
+- 0 - Request succeeded
+- 1 - The API informed you that your request failed
+- 2 - The request failed and the response is not in json format (DynDNS responds to certain errors with html pages)
+- 10+ Curl failed and res contains the curl error message. All curl error codes are recalculated by adding 10 
