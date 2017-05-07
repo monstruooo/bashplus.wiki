@@ -102,6 +102,14 @@ The command “record add” above can process records of the type A, CNAME and 
 
 Bash+ has function dyn_api to access API that can be also evoked as dyn api
 
+![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_api_func.png)
+
+dyn_api  takes care of some aspects such as initiating and maintaining the authorization token. 
+You only need to complete your request with relevant arguments to curl 
+
+So lets take as an example creating an MX record
+From the online API manual
+
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/api_syntax.png)
 
 HTTP Action POST means that your request should include -X POST switch   
