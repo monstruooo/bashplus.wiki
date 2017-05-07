@@ -21,3 +21,10 @@ You start by sourcing files with bash+ functions
 Once you have the functions in your shell and you run the first DynDNS command (any command), you will be prompted for credentials. These are saved as variables inside your shell until you leave the current session
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/cfg.png)
+
+***
+### **Listing/Searching/Creating domains**
+
+You can list all domains in your account with the command dyn ls
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_ls.png)
