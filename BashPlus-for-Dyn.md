@@ -6,7 +6,7 @@ Summary:
 - Creating records
 - Listing/filtering domain records
 - Deleting domains/records
-- Updating existing records
+- [Updating existing records](#updating-existing-records)
 - Custom API requests
 - Appendix A. Notes for scripters
 
