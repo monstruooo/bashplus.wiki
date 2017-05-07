@@ -1,9 +1,9 @@
 
 - [Getting started](#getting-started)
-- Listing/Creating records
-- Updating records
-- Deleting records
-- Working with _dnsme_api_
+- [Listing/Creating records](#listingcreating-records)
+- [Updating records](#updating-records)
+- [Deleting records](#deleting-records)
+- [Working with `dnsme_api`](#working-with-dnsme_api)
 - More _dnsme_ features
 - Rate limit
 
