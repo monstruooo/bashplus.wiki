@@ -150,11 +150,11 @@ Bash+ takes care of several aspects of accessing DynDNS:
 - Token management
 - Publishing changes
 
-Basically whenever you use bash+ dyndns extensions, an authorization token is automatically requested and kept alive. Bash+ functions don’t delete the ticket after completing their requests. However, DynDNS considers it a good practice to close the ticket when the task is completed. In case you want to close the ticket, use `dyn token kill` command.
+Basically whenever you use bash+ dyndns extensions, an authorization token is automatically requested and kept alive. Bash+ functions don’t delete the token after completing their requests. However, DynDNS considers it a good practice to close the token when the task is completed. In case you want to close the token, use `dyn token kill` command.
 
-Sometimes you may want to run asynchronous requests to API with different tokens to avoid the rate limit (5 requests/second). In this case you would run your requests in subshells at the background. To cause bash+ to request a ticket for your subshell, localize variables `dyn_token` and `dyn_token_ts` after you start the subshell and then run `dyn token get` to request new token for the subshell. You can close the ticket with `dyn token kill` command at the end of the subshell.  Here is an example from one of the bash+ functions
+Sometimes you may want to run asynchronous requests to API with different tokens to avoid the rate limit (5 requests/second). In this case you would run your requests in subshells at the background. To cause bash+ to request a ticket for your subshell, localize variables `dyn_token` and `dyn_token_ts` after you start the subshell. New token will be then requested when you run `dyn api` inside the subshell. You can close the token with `dyn token kill` command at the end of the subshell.  Here is an example from one of the bash+ functions
 
-![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_token_kill.png)
+![](https://github.com/monstruooo/images/blob/master/dyn.com/token_kill.png)
 
 Another aspect to consider is the publishing of changes. Most API commands of DynDNS only submit their changes to the API without actually implementing them. You need to send a publish command to activate the new configuration. Keep in mind that if you delete the authorization token, all updates submitted using this token are lost. You need to publish your changes before you close the token
 
