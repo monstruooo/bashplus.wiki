@@ -2,7 +2,7 @@
 
 Summary:
 - [Activating the Bash+ DynDNS extension](#getting-started-with-bash)
-- Listing/Searching/Creating domains
+- [Listing/Searching/Creating domains](#listingsearchingcreating-domains)
 - Creating records
 - Listing/filtering domain records
 - Deleting domains/records
