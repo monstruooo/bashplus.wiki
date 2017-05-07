@@ -3,12 +3,12 @@
 Summary:
 - [Activating the Bash+ DynDNS extension](#getting-started-with-bash)
 - [Listing/Searching/Creating domains](#listingsearchingcreating-domains)
-- Creating records
-- Listing/filtering domain records
-- Deleting domains/records
+- [Creating records](#creating-records)
 - [Updating existing records](#updating-existing-records)
+- [Listing/filtering domain records](#listingfiltering-domain-records)
+- [Deleting domains/records](#deleting-domainsrecords)
 - [Custom API requests](#custom-api-requests)
-- Appendix A. Notes for scripters
+- [Appendix A. Notes for scripters](#appendix-a-notes-for-scripters)
 
 ***
 
