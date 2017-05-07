@@ -168,3 +168,8 @@ Since dyn api doesn’t return output, you don’t pipe or save to variables the
 If you want to  view or process the response from the API in a more friendly format, you can pipe the variable res thru  the function json2bash provided by bash+ 
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/json2bash.png)
+
+For your own functions, you can use dyn_msg command to print info/error messages
+The convention in bash+ is to always  send messages to stderr by using 1>&2 redirection
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_msg.png)
