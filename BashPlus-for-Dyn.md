@@ -28,3 +28,13 @@ Once you have the functions in your shell and you run the first DynDNS command (
 You can list all domains in your account with the command dyn ls
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_ls.png)
+
+Now lets create a new domain. Notice the use of grep to filter domains. Bash+ is still bash. You are working with DynDNS in shell
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/mk_domain.png)
+
+Next, we populate the newly created domain with some records.
+
+Creating a naked A record
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/record_mk_A.png)
