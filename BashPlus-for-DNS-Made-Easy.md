@@ -19,25 +19,25 @@ When you first run any command, you are prompted for your API keys. Your keys ar
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_cfg.jpg)
 
-If you want to enter your credentials again, run command _dnsme cfg reset_
+If you want to enter your credentials again, run command `dnsme cfg reset`
 
 Next you list your domains and create a new domain
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_domain.jpg)
 
-As you could notice the new domain has become visible only after command _dnsme updatedb_
-This is because bash+ works from local cache. When you list your domains for the first time, bash+ detects that there is no cache and downloads the list of domains from the API. However, once the cache is filled, _dnsme ls_ doesn't attempt to contact the API again and continues to use the cache until you issue command _dnsme updatedb_
+As you could notice the new domain has become visible only after command `dnsme updatedb`. 
+This is because bash+ works from local cache. When you list your domains for the first time, bash+ detects that there is no cache and downloads the list of domains from the API. However, once the cache is filled, `dnsme ls` doesn't attempt to contact the API again and continues to use the cache until you issue command `dnsme updatedb`
 
 ***
 
 ### **Listing/Creating records**
 
-Next we create two A records, one of them naked. Notice that until _dnsme updatedb \<domain>_ is run, new records are not listed. This is because _dnsme ls_ uses local cache
+Next we create two A records, one of them naked. Notice that until `dnsme updatedb <domain>` is run, new records are not listed. This is because `dnsme ls` uses local cache
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
 
 Next we are adding a TXT and a CNAME. 
-Notice again the use of _dnsme updatedb_ to refresh the domain data
+Notice again the use of `dnsme updatedb` to refresh the domain data
 Also, notice how you can configure a different TTL than default 1800
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_TXT_CNAME.jpg)
@@ -48,7 +48,7 @@ For example, for an MX record you will need additional mxLevel field
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/record_fields.jpg)
 
-So you will add mxLevel= to the list of arguments of _dnsme mk_
+So you will add mxLevel= to the list of arguments of `dnsme mk`
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_MX.jpg)
 
@@ -57,7 +57,7 @@ So you will add mxLevel= to the list of arguments of _dnsme mk_
 ### **Updating records**
 
 You update records the same way you create them with the exception of naked records. 
-For normal records just run _dnsme mk_ again with new values
+For normal records just run `dnsme mk` again with new values
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/update_record.jpg)
 
@@ -71,7 +71,7 @@ You can add id when working with any existing record, not only naked. This may e
 
 ### **Deleting records**
 
-You delete records by their ids. Notice again the use of _dnsme updatedb \<domain>_ to refresh the list of records
+You delete records by their ids. Notice again the use of `dnsme updatedb <domain>` to refresh the list of records
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/rm_records.jpg)
 
@@ -79,17 +79,17 @@ You delete records by their ids. Notice again the use of _dnsme updatedb \<domai
 
 ### **Working with `dnsme_api`**
 
-To keep you away for trouble, bash+ doesn't have a command to delete domains. You have to do it manually in GUI. However, if you can easily issue your own API requests using bash+ _dyn api_ command. This is how you can do it.
+To keep you away for trouble, bash+ doesn't have a command to delete domains. You have to do it manually in GUI. However, if you can easily issue your own API requests using bash+ `dyn api` command. This is how you can do it.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/api_delete_domain.jpg)
 
-So instead of _dnsmeapi.pl_, you call function _dnsme api_. 
+So instead of `dnsmeapi.pl`, you call function `dnsme api`. 
 
-You don't need to specify the _-H accept:_ and _-H content-type_ headers because _dnsme api_ adds them automatically anyway. You only need to pass -X \<action> and -d \<data> parameters along with the url.
+You don't need to specify the `-H accept:` and `-H content-type` headers because `dnsme api` adds them automatically anyway. You only need to pass `-X <action>` and `-d <data>` parameters along with the url.
 
-According to the manual, the data part should look like {["\<id>"]}. In reality, [\<id>] works just as well.
+According to the manual, the data part should look like `{["<id>"]}`. In reality, `[<id>]` works just as well.
 
-While you can _grep_ the id from _dnsme ls_, bash+ has function _dnsme domain id_ that can do the same more easily.
+While you can `grep` the id from `dnsme ls`, bash+ has function `dnsme domain id` that can do the same more easily.
  
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
