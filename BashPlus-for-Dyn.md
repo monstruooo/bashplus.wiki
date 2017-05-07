@@ -58,4 +58,23 @@ Created a naked text record and listing that record by its id to see all its val
 
 You can also update existing records, using the same command `dyn record mk`
 
-![](https://github.com/monstruooo/images/blob/master/dyn.com/record_update.png)
+![](https://github.com/monstruooo/images/blob/master/dyn.com/record_has_name_update.png)
+
+Updating naked records is more tricky. You should incorporate the record id in your command.
+You do it using a special <id>/@ notation 
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/record_naked_update.png)
+
+You can use <record id>/<record name> notation to update normal records too. This would make your commands run faster when updating existing records
+
+***
+
+### **Listing/filtering domain records**
+
+You have four ways to list records:
+- `dyn ls <domain>` lists records but without values. Fast
+- `dyn ls <domain> all` lists all records with their values. Takes time.
+- `dyn ls <domain> naked` lists all naked records with values
+- `dyn ls <domain> id1 id2 id3`
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_ls_4_ways.png)
