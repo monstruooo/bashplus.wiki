@@ -1,6 +1,18 @@
 # This page is still under construction
 
-Getting started with the bash+ Incapsula extension
+Summary:
+- Activating the Bash+ DynDNS extension
+- Listing/Searching/Creating domains
+- Creating records
+- Listing/filtering domain records
+- Deleting domains/records
+- Updating existing records
+- Custom API requests
+- Appendix A. Notes for scripters
+
+***
+
+### **Getting started with the bash+ Incapsula extension**
 
 You start by sourcing files with bash+ functions
 
