@@ -78,3 +78,12 @@ You have four ways to list records:
 - `dyn ls <domain> id1 id2 id3`
 
 ![](https://github.com/monstruooo/images/blob/master/dyn.com/dyn_ls_4_ways.png)
+
+***
+
+### **Deleting domains/records**
+
+To delete records, run `dyn rm <domain> <record1 id> <record2 id> ...`
+Multiple records can be specified at the same time
+
+![](https://github.com/monstruooo/images/blob/master/dyn.com/rm_records.png)
