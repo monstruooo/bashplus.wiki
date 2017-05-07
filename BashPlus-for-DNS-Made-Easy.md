@@ -4,8 +4,8 @@
 - [Updating records](#updating-records)
 - [Deleting records](#deleting-records)
 - [Working with `dnsme_api`](#working-with-dnsme_api)
-- More _dnsme_ features
-- Rate limit
+- [More 'dnsme` features](#more-dnsme-features)
+- [Rate limit](#rate-limit)
 
 ***
 
@@ -105,11 +105,11 @@ in the example below, _res_ contains a json with the list of domains downloaded 
 
 ***
 
-### **More _dnsme_ features**
+### **More `dnsme` features**
 
-_dnsme cat_ and _dnsme cat \<domain>_ will print the list of domains or the records of a particular domain respectively in raw json format.
+`dnsme cat` and `dnsme cat \<domain>` will print the list of domains or the records of a particular domain respectively in raw json format.
 
-These are original configuration jsons returned by the API. _dnsme cat_ works from the local cache. Use _dnsme updatedb_ to update the cache to see the latest changes.
+These are original configuration jsons returned by the API. `dnsme cat` works from the local cache. Use `dnsme updatedb` to update the cache to see the latest changes.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_cat.jpg)
 
