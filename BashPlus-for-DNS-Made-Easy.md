@@ -1,11 +1,11 @@
 
-### 1. Getting started
-### 2. Listing/Creating records
-### 3. Updating records
-### 4. Deleting records
-### 5. Working with _dnsme_api_
-### 6. More _dnsme_ features
-### 7. Rate limit
+- [Getting started](#getting-started)
+- Listing/Creating records
+- Updating records
+- Deleting records
+- Working with _dnsme_api_
+- More _dnsme_ features
+- Rate limit
 
 ***
 
