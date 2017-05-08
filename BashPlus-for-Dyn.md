@@ -1,5 +1,3 @@
-# This page is still under construction
-
 Summary:
 - [Activating the Bash+ DynDNS extension](#getting-started-with-bash)
 - [Listing/Searching/Creating domains](#listingsearchingcreating-domains)
