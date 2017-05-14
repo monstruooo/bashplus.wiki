@@ -121,7 +121,7 @@ These are original configuration jsons returned by the API. `dnsme cat` works fr
 
 ### **Rate Limit**
 
-You are currently officially limited to 150 requests per 5 minutes. If you exceed the limit, your next commands fail. In case you write scripts using bash+, 'dnsme api' command takes care of the rate limit by suspending your script for as long as needed.
+You are currently officially limited to 150 requests per 5 minutes. If you exceed the limit, your next commands fail. In case you write scripts using bash+, `dnsme api` command takes care of the rate limit by suspending your script for as long as needed.
 
 Besides, working from local cache and updating it only when necessary should allow you to save on extra requests. 
 
