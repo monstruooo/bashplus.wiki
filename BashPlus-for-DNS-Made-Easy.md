@@ -38,6 +38,8 @@ Next we create two A records, one of them naked. Notice that until `dnsme update
 
 'args2json' is basically a bash+ function that converts arguments to json format. In this case 'args2json' creates a json with information about the new record which 'dnsme api' passes directly to the API.
 
+![](https://github.com/monstruooo/images/blob/master/dnsme/args2json.jpg)
+
 Next we are adding a TXT and a CNAME. 
 Notice again the use of `dnsme updatedb` to refresh the domain data
 Also, notice how you can configure a different TTL than default 1800
