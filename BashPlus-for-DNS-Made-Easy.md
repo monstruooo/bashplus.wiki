@@ -65,7 +65,7 @@ For normal records just run `dnsme mk` again with new values
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/update_record.jpg)
 
-For naked records, you need to specify their id to identify them
+For naked records, you need to specify their id to update existing records. Otherwise, a new record is created
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/update_naked.jpg) 
 
