@@ -57,7 +57,7 @@ For example, for an MX record you will need additional mxLevel field
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/record_fields.jpg)
 
-So you will add `mxLevel=` to the list of arguments of `dnsme mk`
+So you will add `mxLevel=` to the list of arguments of `dnsme mk`. Here I am saving the output of `args2json` to a variable `mx_json` before running `dnsme mk`. It works the same as the commands above with `args2json` on the same line with `dnsme mk`.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_MX.jpg)
 
