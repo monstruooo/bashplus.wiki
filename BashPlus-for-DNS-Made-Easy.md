@@ -36,15 +36,15 @@ Next we create two A records, one of them naked. Notice that until `dnsme update
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
 
-'args2json' is basically a bash+ function that converts arguments to json format. In this case 'args2json' creates a json with information about the new record which 'dnsme api' passes directly to the API.
-
-![](https://github.com/monstruooo/images/blob/master/dnsme/args2json.jpg)
-
 The backslash `\` means that the command continues on the next line. It's basically:
 ```
 dnsme mk "$(args2json ... )" "$(args2json ... )" ...
 ```
 That is, `dnsme mk` can create several records at the same time. Your script would run faster if you process your records in one batch instead of running `dnsme mk` for each one of them separately.
+
+'args2json' is basically a bash+ function that converts arguments to json format. In this case 'args2json' creates a json with information about the new record which 'dnsme api' passes directly to the API.
+
+![](https://github.com/monstruooo/images/blob/master/dnsme/args2json.jpg)
 
 Next we are adding a TXT and a CNAME. 
 Notice again the use of `dnsme updatedb` to refresh the domain data
@@ -76,6 +76,8 @@ For naked records, you need to specify their id to update existing records. Othe
 ![](https://github.com/monstruooo/images/blob/master/dnsme/update_naked.jpg) 
 
 You can add id when working with any existing record, not only naked. This may even make the command run a bit faster
+
+You can update several records at once just as you can create them in one batch. Moreso, you can mix new records and existing records that need to be updated in the same command. `dnsme mk` can sort it all out 
 
 ***
 
