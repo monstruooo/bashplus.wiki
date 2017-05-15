@@ -106,6 +106,8 @@ While you can `grep` the id from `dnsme ls`, bash+ has function `dnsme domain id
  
 ![](https://github.com/monstruooo/images/blob/master/dnsme/dnsme_api_delete_domain.jpg)
 
+Tip: `dnsme api` automatically adds `https://api.dnsmadeeasy.com/V2.0` to the url. Instead of `https://api.dnsmadeeasy.com/V2.0/dns/managed/$id` you could just as well just type `dns/managed/$id`
+
 `[[ -n $id ]]` is a bash trick to check if the variable has a value.
 
 You can check the result of `dnsme api` thru variable `res_code`. If it's 0, the command completed successfully.
