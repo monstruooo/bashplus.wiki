@@ -41,8 +41,7 @@ Next we create two A records, one of them naked. Notice that until `dnsme update
 ![](https://github.com/monstruooo/images/blob/master/dnsme/args2json.jpg)
 
 Next we are adding a TXT and a CNAME. 
-Notice again the use of `dnsme updatedb` to refresh the domain data
-Also, notice how you can configure a different TTL than default 1800
+Notice again the use of `dnsme updatedb` to refresh the domain data.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_TXT_CNAME.jpg)
 
@@ -62,6 +61,8 @@ So you will add `mxLevel=` to the list of arguments of `dnsme mk`
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_MX.jpg)
 
+Also, notice how you can configure a different TTL than default 1800
+
 ***
 
 ### **Updating records**
@@ -77,7 +78,7 @@ For naked records, you need to specify their id to update existing records. Othe
 
 You can add id when working with any existing record, not only naked. This may even make the command run a bit faster
 
-You can update several records at once just as you can create them in one batch. Moreso, you can mix new records and existing records that need to be updated in the same command. `dnsme mk` can sort it all out 
+You can update several records at once just as you can create several new records in one batch. Moreso, you can mix new records and existing records that need to be updated in the same command. `dnsme mk` can sort it all out 
 
 ***
 
