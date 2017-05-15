@@ -36,12 +36,6 @@ Next we create two A records, one of them naked. Notice that until `dnsme update
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_A_records.jpg)
 
-The backslash `\` means that the command continues on the next line. It's basically:
-```
-dnsme mk "$(args2json ... )" "$(args2json ... )" ...
-```
-That is, `dnsme mk` can create several records at the same time. Your script would run faster if you process your records in one batch instead of running `dnsme mk` for each one of them separately.
-
 'args2json' is basically a bash+ function that converts arguments to json format. In this case 'args2json' creates a json with information about the new record which 'dnsme api' passes directly to the API.
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/args2json.jpg)
@@ -51,6 +45,12 @@ Notice again the use of `dnsme updatedb` to refresh the domain data
 Also, notice how you can configure a different TTL than default 1800
 
 ![](https://github.com/monstruooo/images/blob/master/dnsme/mk_TXT_CNAME.jpg)
+
+The backslash `\` means that the command continues on the next line. It's basically:
+```
+dnsme mk "$(args2json ... )" "$(args2json ... )" ...
+```
+That is, `dnsme mk` can create several records at the same time. Your script would run faster if you process your records in one batch instead of running `dnsme mk` for each one of them separately.
 
 If you want to create records of other types, consult the [API documentation](http://www.dnsmadeeasy.com/pdf/API-Docv2.pdf)
 
