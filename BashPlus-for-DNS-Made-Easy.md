@@ -11,9 +11,9 @@
 
 ### **Getting started**
 
-You start by sourcing bash+ functions
+You start by sourcing the file `common.functions`. This will source all other files that contain bash+ functions
 
-![](https://github.com/monstruooo/images/blob/master/dnsme/src_func.jpg)
+![](https://github.com/monstruooo/images/blob/master/source_functions.jpg)
 
 When you first run any command, you are prompted for your API keys. Your keys are then saved as variables inside your shell and will persist until your close the current shell session
 
